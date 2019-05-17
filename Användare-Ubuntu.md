@@ -1,7 +1,7 @@
-adduser (useradd) namn
-shadow
-group 
-deluser namn
-addgroup
-usermod
-skel/
+* adduser (useradd) namn
+* shadow
+* group 
+* deluser namn
+* addgroup
+* usermod
+* skel/
