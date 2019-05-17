@@ -4,4 +4,3 @@
 * deluser namn
 * addgroup
 * usermod
-* skel/
