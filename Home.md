@@ -1,1 +1,7 @@
-Welcome to the n-tverksteknik-gittest wiki!
+[Home](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki)
+[Användare](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/Anv%C3%A4ndare-Ubuntu)
+[APT](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/APT)
+[Echo,Grep&Cat](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/Echo,Grep&Cat)
+[Filhantering](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/Filhantering)
+[System Information](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/System-Information)
+[Filträttighetre](https://github.com/joelnilsson/n-tverksteknik-gittest/wiki/Ubuntu-filr%C3%A4ttigheter)
